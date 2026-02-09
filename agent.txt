@@ -1,0 +1,1 @@
+An AI agent is an artificial intelligence that has a specific role, goals, and instructions to guide its behavior.
